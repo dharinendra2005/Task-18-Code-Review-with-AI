@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Python / Node artifacts (if any local test scripts are run)
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+*.log
+
+# Temp files
+*.tmp
+*.bak
